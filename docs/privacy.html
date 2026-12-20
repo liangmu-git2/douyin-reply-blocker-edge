@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>隐私政策 · 回评清理台</title>
+<style>
+  body{margin:0;background:#0f1117;color:#e6e8ef;font:15px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif}
+  main{max-width:820px;margin:0 auto;padding:48px 24px 72px}
+  h1{font-size:28px;margin:0 0 8px}h2{font-size:18px;margin:32px 0 8px;color:#fff}
+  p,li{color:#c7cbd6}.muted{color:#8c93a3;font-size:13px}
+  a{color:#7dd3fc}code{background:#1a1e29;padding:1px 6px;border-radius:5px;color:#f4a5b8}
+  .card{background:#151925;border:1px solid #252b3b;border-radius:14px;padding:20px 24px;margin-top:20px}
+</style>
+</head>
+<body>
+<main>
+  <h1>回评清理台 · 隐私政策</h1>
+  <p class="muted">最后更新：2026-12-20</p>
+  <div class="card">
+    <p>「回评清理台 · 抖音评论管理」（以下简称本扩展）是一款在浏览器本地运行的个人效率工具。我们重视你的隐私，本扩展<strong>不会把任何数据上传到开发者服务器</strong>，也没有数据收集、分析或广告组件。</p>
+  </div>
+
+  <h2>1. 本扩展处理哪些数据</h2>
+  <ul>
+    <li><strong>抖音登录状态检查</strong>：读取 <code>www.douyin.com</code> 与 <code>creator.douyin.com</code> 的登录 Cookie 是否存在的布尔结果，仅用于显示「已登录/未登录」；不读取、不保存、不上传 Cookie 值。</li>
+    <li><strong>评论与作品信息</strong>：在你主动点击「开始拉取」「同步我的作品」「加载评论」时，从当前已登录的抖音页面读取评论内容、昵称、账号标识、时间、作品标题等，保存在浏览器本地存储 <code>chrome.storage.local</code> 中，仅用于在扩展页面展示与处理。</li>
+    <li><strong>配置与词典</strong>：拉取窗口、自动巡检配置、人工校准的恶意/良性关键词保存在本地存储中。</li>
+    <li><strong>运行日志</strong>：最近操作日志保存在本地存储中，便于排查问题。</li>
+  </ul>
+
+  <h2>2. 数据如何被使用</h2>
+  <ul>
+    <li>所有识别与处理逻辑均在浏览器本地执行（内置离线规则引擎），不调用第三方 AI 接口。</li>
+    <li>拉黑、删除评论、取消拉黑等操作，都是通过你的浏览器在你已登录的抖音页面中模拟人工点击完成的。</li>
+    <li>本扩展不会出售、出租、共享或转让你的数据给任何第三方。</li>
+  </ul>
+
+  <h2>3. 权限说明</h2>
+  <ul>
+    <li><code>storage</code>：在本地保存评论列表、作品列表、词典与自动巡检配置。</li>
+    <li><code>alarms</code>：定时触发自动巡检任务。</li>
+    <li><code>tabs</code>：打开或复用抖音与创作者中心标签页，以便执行采集和操作。</li>
+    <li><code>cookies</code>：仅检查抖音登录 Cookie 是否存在，用于登录状态提示。</li>
+    <li><code>scripting</code>：在已打开的抖音页面注入内容脚本。</li>
+    <li><code>host_permissions</code>（仅 <code>www.douyin.com</code> 与 <code>creator.douyin.com</code>）：在抖音页面读取评论/作品并执行点击操作。</li>
+  </ul>
+
+  <h2>4. 数据存储与删除</h2>
+  <ul>
+    <li>数据仅保存在你本机的浏览器存储中，不会跨设备同步到我们的服务。</li>
+    <li>你可以在扩展页面点击「清空列表」「清空日志」，或在浏览器中移除本扩展，来清除全部本地数据。</li>
+  </ul>
+
+  <h2>5. 第三方服务</h2>
+  <p>本扩展不集成任何第三方统计、广告或远程代码。扩展页面中的「捐助支持」仅展示一张静态收款码图片，点击与扫码支付均发生在微信客户端内，本扩展不会获取任何支付信息。</p>
+
+  <h2>6. 免责声明</h2>
+  <p>本扩展为个人工具，与抖音官方无关。使用自动化操作可能触发平台风控，请合理设置操作频率，并自行承担使用风险。</p>
+
+  <h2>7. 联系方式</h2>
+  <p>如有隐私相关问题，请通过项目仓库提交 Issue：<a href="https://github.com/liangmu-git2/douyin-reply-blocker-edge/issues">github.com/liangmu-git2/douyin-reply-blocker-edge/issues</a>。</p>
+</main>
+</body>
+</html>
