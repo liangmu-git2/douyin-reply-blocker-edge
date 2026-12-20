@@ -1,9 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "回评清理台 · 抖音评论管理",
-  "short_name": "回评清理台",
+  "default_locale": "zh_CN",
+  "name": "__MSG_extName__",
+  "short_name": "__MSG_extShortName__",
   "version": "1.0.0",
-  "description": "本地运行：拉取抖音评论与作品评论，AI 识别恶意/良性评论，支持批量拉黑、删除自己作品下的评论与定时巡检。",
+  "description": "__MSG_extDescription__",
   "permissions": ["storage", "alarms", "tabs", "cookies", "scripting"],
   "host_permissions": [
     "https://www.douyin.com/*",
@@ -13,7 +14,7 @@
     "service_worker": "background.js"
   },
   "action": {
-    "default_title": "打开回评清理台",
+    "default_title": "__MSG_actionTitle__",
     "default_icon": {
       "16": "icons/icon16.png",
       "32": "icons/icon32.png",
